@@ -4,15 +4,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>حساباتي الرسمية</title>
 
+<!-- Font Awesome Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <style>
+
 body {
     background: #101827;
     color: white;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     text-align: center;
-    padding: 30px;
+    padding: 30px 15px;
 }
 
 .container {
@@ -21,12 +27,22 @@ body {
 }
 
 h1 {
-    margin-bottom: 30px;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 35px;
+    margin-bottom: 20px;
 }
 
 a {
-    display: block;
-    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: white;
     color: #101827;
     text-decoration: none;
     padding: 16px;
@@ -34,11 +50,38 @@ a {
     border-radius: 12px;
     font-size: 18px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 a:hover {
-    background: #00d4ff;
+    transform: scale(1.04);
+    background: #e5e7eb;
 }
+
+a i {
+    font-size: 23px;
+}
+
+/* Social Media Colors */
+
+.facebook i { color: #1877F2; }
+.tiktok i { color: #000000; }
+.instagram i { color: #E1306C; }
+.whatsapp i { color: #25D366; }
+.youtube i { color: #FF0000; }
+
+/* Payment Colors */
+
+.vodafone i { color: #E60000; }
+.etisalat i { color: #00A859; }
+.instapay i { color: #6B36A8; }
+
+.footer {
+    margin-top: 35px;
+    font-size: 13px;
+    color: #aaa;
+}
+
 </style>
 </head>
 
@@ -47,15 +90,56 @@ a:hover {
 <div class="container">
 
 <h1>أهلاً بيك 👋</h1>
-<h2>حساباتي على مواقع التواصل</h2>
 
-<a href="https://www.facebook.com/share/1CNVycifes/" target="_blank">Facebook</a>
+<h2>حساباتنا على مواقع التواصل</h2>
 
-<a href="https://www.instagram.com/ahmed_helmy_elgazery?dlrf=MTNsMGxkb3dscHFheg==" target="_blank">Instagram</a>
+<a class="facebook" href="FACEBOOK_LINK" target="_blank">
+<i class="fa-brands fa-facebook"></i>
+Facebook
+</a>
 
-<a href="https://wa.me/+201125834790" target="_blank">WhatsApp</a>
+<a class="tiktok" href="TIKTOK_LINK" target="_blank">
+<i class="fa-brands fa-tiktok"></i>
+TikTok
+</a>
+
+<a class="instagram" href="INSTAGRAM_LINK" target="_blank">
+<i class="fa-brands fa-instagram"></i>
+Instagram
+</a>
+
+<a class="whatsapp" href="WHATSAPP_LINK" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+WhatsApp
+</a>
+
+<a class="youtube" href="YOUTUBE_LINK" target="_blank">
+<i class="fa-brands fa-youtube"></i>
+YouTube
+</a>
 
 
+<h2>وسائل الدفع الإلكتروني 💳</h2>
+
+<a class="vodafone" href="tel:01000000000">
+<i class="fa-solid fa-wallet"></i>
+Vodafone Cash
+</a>
+
+<a class="etisalat" href="tel:01100000000">
+<i class="fa-solid fa-wallet"></i>
+Etisalat Cash
+</a>
+
+<a class="instapay" href="https://ipn.eg/S/ahmedhelmy4790/instapay/8lVICd" target="_blank">
+<i class="fa-solid fa-money-bill-transfer"></i>
+InstaPay
+</a>
+
+
+<div class="footer">
+جميع الحقوق محفوظة ©
+</div>
 
 </div>
 
